@@ -1,0 +1,23 @@
+project:
+  name: modern-data-engineering-portfolio
+  environment: development
+
+sources:
+
+  - source_name: customers
+    file_name: CUSTOMERS.csv
+    file_path: data/source/CUSTOMERS.csv
+    format: csv
+    expected_rows: 20
+
+  - source_name: products
+    file_name: PRODUCTS.csv
+    file_path: data/source/PRODUCTS.csv
+    format: csv
+    expected_rows: 20
+
+  - source_name: orders
+    file_name: ORDERS.csv
+    file_path: data/source/ORDERS.csv
+    format: csv
+    expected_rows: 20

@@ -1,0 +1,21 @@
+CustomerID,CustomerName,Country,Email
+1001, John Smith ,Nigeria,john.smith@email.com
+1002,mary jones,Ghana,mary.jones@email.com
+1003,DAVID BROWN,nigeria,david.brown@email.com
+1004,Sarah Williams, Kenya ,sarah.w@email.com
+1005,Michael Johnson,Nigeria,null
+1006,Grace Okafor,NIGERIA,grace.o@email.com
+1007,Daniel Mensah,Ghana,daniel.m@email.com
+1008,James Wilson,kenya,james.w@email.com
+1009, Linda Adeyemi,Nigeria ,linda.a@email.com
+1010,Peter Anderson,Ghana,peter@email
+1011,Emma Taylor,Nigeria,emma.t@email.com
+1012,Samuel Brown,KENYA,samuel.b@email.com
+1013,Olivia Davis,Nigeria,olivia.d@email.com
+1014,Benjamin Clark ,ghana,ben.c@email.com
+1015,Sophia Lewis, Nigeria ,sophia.l@email.com
+1016,Isaac Mensah,Ghana,isaac.m@email.com
+1017,Amelia Moore,Kenya,amelia.m@email.com
+1018,Joseph Ade,Nigeria,joseph.a@email.com
+1019,Isabella King,Ghana,isabella.k@email.com
+1020,Thomas Wright,Nigeria,thomas.w@email.com

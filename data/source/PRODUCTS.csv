@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,Price
+2001,Laptop,Electronics,850
+2002,monitor,electronics,300
+2003,Keyboard ,Accessories,75
+2004,Mouse, accessories ,40
+2005,Printer,Office Equipment,null
+2006,Desk,Furniture,450
+2007,Office Chair,furniture,350
+2008, Headset,Accessories,120
+2009,Webcam,ELECTRONICS,150
+2010,Tablet,Electronics,500
+2011,Laptop Bag,Accessories,65
+2012,USB Cable,accessories,15
+2013,External Hard Drive,Storage,120
+2014,SSD,storage,180
+2015,Router,Networking,null
+2016,Switch,networking,220
+2017,Projector,Office Equipment,700
+2018,Desk Lamp,Furniture,45
+2019,Phone,Electronics,600
+2020,Printer Ink,office equipment,55
